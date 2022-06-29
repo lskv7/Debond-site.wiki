@@ -6,7 +6,7 @@ First connect to Vultr website
 2.
 Add your ssh key to Vultr
 3.
-Get the address and password of the instance (current: 45.77.173.91, pwd ...)
+Get the address and password of the instance (current: ..., pwd ...)
 4.
 Open a local terminal (you can also use theirs) and enter ssh@45.77.173.91
 5.
