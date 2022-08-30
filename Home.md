@@ -8,7 +8,7 @@ Add your ssh key to Vultr
 3.
 Get the address and password of the instance (current: ..., pwd ...)
 4.
-Open a local terminal (you can also use theirs) and enter ssh@45.77.173.91
+Open a local terminal (you can also use theirs) and enter ssh@..
 5.
 Enter the password from 3) You are now connected to the instance.
 Static website deployment
